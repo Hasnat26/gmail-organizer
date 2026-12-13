@@ -1,0 +1,9 @@
+Enabled,Rule name,Gmail search,Label,Skip inbox,Mark as read,Apply to existing mail
+FALSE,Receipts,"subject:(receipt OR invoice OR ""order confirmation"")",Receipts,FALSE,FALSE,TRUE
+FALSE,Statements,subject:statement has:attachment,Finance/Statements,FALSE,FALSE,TRUE
+FALSE,Promotions,category:promotions,Promotions,TRUE,TRUE,FALSE
+FALSE,Social notifications,category:social,Social,TRUE,FALSE,FALSE
+FALSE,Job alerts,"subject:(""job alert"" OR ""jobs for you"" OR ""new jobs"")",Job alerts,TRUE,FALSE,TRUE
+FALSE,Travel,"subject:(itinerary OR ""boarding pass"" OR ""booking confirmation"")",Travel,FALSE,FALSE,TRUE
+FALSE,Calendar invites,filename:invite.ics,Calendar,FALSE,FALSE,FALSE
+FALSE,Newsletters to read later,from:(newsletter@example.com),To read,TRUE,FALSE,TRUE

@@ -1,0 +1,8 @@
+node_modules/
+.clasp.json
+.clasprc.json
+*.log
+.DS_Store
+# Never commit exports from a real mailbox
+*mailFilters*.xml
+*.local.csv
