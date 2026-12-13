@@ -5,6 +5,7 @@ Thanks for helping make Gmail Organizer better. All contributions are welcome, b
 ## Easy ways to help
 
 - **Star the repo** so more people can find it.
+- **Add a well-known sender** (a big international bank, shop, airline, job site...) to `KNOWN_DOMAINS` in `src/Code.gs`, so analysis sorts it correctly for everyone. Only public company domains, never personal addresses.
 - **Add a rule** to the [rules cookbook](docs/rules-cookbook.md). Useful, generic rules are the easiest first PR.
 - **Report a bug** with the [bug template](.github/ISSUE_TEMPLATE/bug_report.md).
 - **Improve the docs**, especially the setup guide for first-time Apps Script users.
@@ -28,7 +29,7 @@ The whole tool is one file, [`src/Code.gs`](src/Code.gs), so it can be copy-past
 ## Guidelines
 
 - Keep it safe: no feature should delete email or open links without the user clicking.
-- Keep it private: no network calls outside Google services, no analytics.
+- Keep it private: read headers only, never message bodies. No network calls outside Google services, except the optional Gemini step that the user turns on with their own key. No analytics.
 - Pure helper functions (ending in `_`, no Google services) should get a test in `tests/run-tests.js`.
 - Plain ES5-style Apps Script is fine; it runs on the V8 runtime.
 - Never commit real email addresses or mailbox data. Use `example.com` in examples.

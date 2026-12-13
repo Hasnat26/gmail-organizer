@@ -2,9 +2,13 @@
 
 Copy any row into the **Rules** sheet. Each rule is a normal [Gmail search](https://support.google.com/mail/answer/7190), so you can test it first by pasting the search into Gmail's search box.
 
-Replace `example.com` with the real sender's domain from your **Senders** sheet.
+Replace `example.com` with the real sender's domain from your **Suggestions** or **Senders** sheet.
 
 Columns: **Gmail search** | **Label** | **Skip inbox** | **Mark as read**
+
+Tick **Apply to existing mail** on every rule you copy. Together with **Skip inbox**, that is what moves mail you already have out of the inbox; without it, only new mail is sorted.
+
+Tip: since v0.2, **1. Analyse my mailbox** builds rules like these for you from your own mail. Use this cookbook for extra rules.
 
 ## Money
 
