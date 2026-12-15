@@ -8,6 +8,8 @@
 
 **Let your own mailbox decide your labels. Gmail Organizer studies who actually emails you, suggests a clean label system with sub-labels, keeps people and security codes in your inbox, and moves the rest, old mail included, into place.**
 
+<!-- DEMO GIF: docs/demo.gif, 15-20 s, addresses blurred -->
+
 Free and open source. No server, no sign-up, no subscription. Runs inside your own Google account from a Google Sheet. AI is optional and off by default.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
