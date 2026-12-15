@@ -12,6 +12,7 @@ Free and open source. No server, no sign-up, no subscription. Runs inside your o
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Tests](https://github.com/Hasnat26/gmail-organizer/actions/workflows/test.yml/badge.svg)](https://github.com/Hasnat26/gmail-organizer/actions/workflows/test.yml)
+[![GitHub release](https://img.shields.io/github/v/release/Hasnat26/gmail-organizer)](https://github.com/Hasnat26/gmail-organizer/releases/latest)
 [![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?logo=google&logoColor=white)](https://developers.google.com/apps-script)
 [![No coding needed](https://img.shields.io/badge/setup-5%20minutes%2C%20no%20coding-blue)](docs/setup-guide.md)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
