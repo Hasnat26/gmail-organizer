@@ -23,7 +23,7 @@ Free and open source. No server, no sign-up, no subscription. Runs inside your o
 
 ---
 
-## Why
+## 💡 Why
 
 Everyone's inbox is different. A fixed list of "Receipts, Promotions, Newsletters" fits nobody perfectly, and building 30 Gmail filters by hand is tedious.
 
@@ -171,6 +171,6 @@ node tests/run-tests.js
 
 If Gmail Organizer saved you some time, a star helps other people find it. Sharing your before/after inbox count in an issue or on social media helps too.
 
-## License
+## 📄 License
 
 [MIT](LICENSE). Not affiliated with or endorsed by Google. Gmail and Gemini are trademarks of Google LLC.
